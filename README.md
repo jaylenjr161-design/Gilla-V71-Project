@@ -1,3 +1,5 @@
+![Gilla Open Source banner](docs/gilla-banner.png)
+
 > **⚠️ DISCLAIMER: THIS PROJECT DOES NOT CONTAIN MALWARE.**
 
 # Gilla Unity Project v71
